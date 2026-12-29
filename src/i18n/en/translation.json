@@ -10,6 +10,7 @@
     "process": "How it works",
     "about": "About us",
     "faq": "FAQ",
+    "reviews": "Reviews",
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -149,6 +150,12 @@
         "answer": "Valuation, agreement and payment are often completed the same day. The exact time depends on where the vehicle is and whether the documents are ready."
       }
     }
+  },
+  "reviews": {
+    "title": "What clients say",
+    "quote": "“{{text}}”",
+    "rating": "Rating: {{rating}} out of 5",
+    "unsigned": "Client name missing"
   },
   "contact": {
     "title": "Contact",

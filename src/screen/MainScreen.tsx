@@ -10,6 +10,7 @@ import { Contact } from '@/sections/Contact/Contact'
 import { Faq } from '@/sections/Faq/Faq'
 import { Hero } from '@/sections/Hero/Hero'
 import { Process } from '@/sections/Process/Process'
+import { Reviews } from '@/sections/Reviews/Reviews'
 import { Vehicles } from '@/sections/Vehicles/Vehicles'
 import { PageLayout } from './PageLayout'
 
@@ -39,6 +40,9 @@ export function MainScreen() {
       </Suspense>
       <Suspense>
         <Faq />
+      </Suspense>
+      <Suspense>
+        <Reviews />
       </Suspense>
       <Suspense>
         <Contact />
