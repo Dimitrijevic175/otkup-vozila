@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Brzi otkup automobila – we buy cars",
+    "description": "We buy damaged, working and non-working vehicles, and vehicles that cannot be registered. Fast, fair, no hassle."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Brzi otkup automobila, home",
+    "vehicles": "What we buy",
+    "process": "How it works",
+    "about": "About us",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "switchLanguage": "SR, Prebaci na srpski",
+    "skip": "Skip to content",
+    "call": "Call {{phone}}"
+  },
+  "hero": {
+    "titleStart": "We buy",
+    "titleAccent": "your car",
+    "subtitle": "Fast. Fair. No hassle.",
+    "badgePrice": "Up to €5,000",
+    "badgeText": "Free valuation and towing",
+    "call": "Call now",
+    "offer": "Get an offer",
+    "scene": "Drawing: a yellow tow truck loads a wrecked car and drives it away.",
+    "story": {
+      "wreck": "Wrecked car?",
+      "tow": "We come and get it.",
+      "paid": "Paid right away"
+    }
+  },
+  "vehicles": {
+    "title": "What do we buy?",
+    "subtitle": "Cars of every make and year, up to €5,000, in any condition.",
+    "types": {
+      "damaged": {
+        "title": "Damaged vehicles",
+        "text": "Damaged or written off in a road accident.",
+        "alt": "White car with a broken front bumper"
+      },
+      "working": {
+        "title": "Working vehicles",
+        "text": "Cars in running order that you want to sell quickly.",
+        "alt": "Black estate car parked on gravel"
+      },
+      "broken": {
+        "title": "Non-working vehicles",
+        "text": "Broken down or missing parts. They don’t have to drive, we come and get them.",
+        "alt": "Old red Lada with a front wheel missing"
+      },
+      "unregistered": {
+        "title": "Vehicles that cannot be registered",
+        "text": "Old vehicles and vehicles that no longer have plates.",
+        "alt": "Old blue Zastava 101 overgrown with weeds"
+      }
+    }
+  },
+  "process": {
+    "title": "How does it work?",
+    "subtitle": "Five steps, from enquiry to payment.",
+    "steps": {
+      "inquiry": {
+        "title": "Send an enquiry",
+        "text": "Call us or message us on WhatsApp or Viber."
+      },
+      "offer": {
+        "title": "Get an offer",
+        "text": "You will soon receive our best offer."
+      },
+      "agreement": {
+        "title": "Agreement and inspection",
+        "text": "We agree the terms to suit your needs."
+      },
+      "pickup": {
+        "title": "Vehicle pickup",
+        "text": "We come to your address, quickly and safely."
+      },
+      "payment": {
+        "title": "Immediate payment",
+        "text": "We pay right away, in cash or by bank transfer."
+      }
+    }
+  },
+  "benefits": {
+    "title": "Benefits",
+    "payout": {
+      "title": "Fast payment",
+      "text": "Money in your hands the same day."
+    },
+    "valuation": {
+      "title": "Honest valuation",
+      "text": "Always a fair offer and full respect."
+    },
+    "transport": {
+      "title": "Free towing",
+      "text": "We collect the vehicle from your address at our expense."
+    },
+    "costs": {
+      "title": "No hidden costs",
+      "text": "A safe transaction, with no risk."
+    }
+  },
+  "about": {
+    "title": "About us",
+    "lead": "Brzi otkup automobila is a reliable company that buys vehicles of every kind, quickly and safely.",
+    "goal": "Our goal is to give you a fair offer, professional service and full discretion in the shortest time possible.",
+    "whyTitle": "Why us?",
+    "why": "Because we understand your situation. Whether the vehicle was destroyed in an accident, is old, does not run or has no plates, we are here to help.",
+    "motto": "Your trust, our mission."
+  },
+  "faq": {
+    "title": "Common questions",
+    "subtitle": "Didn’t find your answer? Call us.",
+    "items": {
+      "vehicles": {
+        "question": "Which vehicles do you buy?",
+        "answer": "Cars of every make and year, in any condition: working, not working, damaged, and those that can no longer be registered."
+      },
+      "price": {
+        "question": "How much can I get for my car?",
+        "answer": "Up to €5,000. The amount depends on the make, year, mileage and condition. The valuation is free, and you decide whether to accept the offer."
+      },
+      "damaged": {
+        "question": "Do you buy damaged vehicles?",
+        "answer": "Yes, even when the vehicle can no longer be driven. Send us a short description of the damage and we will make you an offer."
+      },
+      "registration": {
+        "question": "What if the car is not registered or has no plates?",
+        "answer": "That is not a problem. We also buy vehicles whose registration has expired and vehicles that cannot be registered."
+      },
+      "documents": {
+        "question": "Which documents do I need?",
+        "answer": "Usually the owner’s ID card and the vehicle registration certificate. If something is missing, call us and we will tell you what is needed in your case."
+      },
+      "payment": {
+        "question": "When and how do I get the money?",
+        "answer": "Right after we agree, in cash or by bank transfer, whichever suits you."
+      },
+      "transport": {
+        "question": "Do you collect the vehicle, and what does it cost?",
+        "answer": "We come to your address and take the vehicle away on a tow truck. Towing is free."
+      },
+      "duration": {
+        "question": "How long does the whole process take?",
+        "answer": "Valuation, agreement and payment are often completed the same day. The exact time depends on where the vehicle is and whether the documents are ready."
+      }
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Call us or send a message with a short description of the vehicle.",
+    "whatsapp": "WhatsApp",
+    "viber": "Viber",
+    "message": "Hello, I would like an offer for my car.",
+    "address": "Address",
+    "map": "Map: Tatjane Bošnjak 8, Čukarica, Belgrade",
+    "phone": "Phone",
+    "write": "Send a message"
+  },
+  "footer": {
+    "rights": "Brzi otkup automobila",
+    "legal": "Terms of use and privacy"
+  },
+  "legal": {
+    "title": "Terms of use and privacy",
+    "description": "Terms of use and privacy information for the Brzi otkup automobila website.",
+    "photosTitle": "Photos",
+    "photos": "The vehicle photos are cropped, their colours are adjusted and the plates are blurred. Authors and licences:",
+    "sections": {
+      "operator": {
+        "title": "Who runs this site",
+        "text": "This site is run by Brzi otkup automobila, {{address}}. For any questions, call {{phone}}. By using the site you accept these terms."
+      },
+      "offer": {
+        "title": "Offers and prices",
+        "text": "This site informs you about our vehicle buying service. Amounts on the site are approximate and are not a binding offer. We agree the final price with you after valuing the vehicle, and you decide whether to accept it."
+      },
+      "content": {
+        "title": "Site content",
+        "text": "We try to keep the information on this site accurate and up to date, but mistakes are possible. The texts and logo may not be used without our consent. The photos are covered by the licences listed at the bottom of this page."
+      },
+      "data": {
+        "title": "Your data",
+        "text": "This site has no forms or user accounts. When you call or message us, we receive your phone number and whatever you tell us about yourself and the vehicle. We use it to make you an offer and arrange the purchase. Messages sent through WhatsApp and Viber are also covered by their own privacy policies."
+      },
+      "language": {
+        "title": "What the site remembers",
+        "text": "If you change the language, your choice is saved only in your browser. The site itself sets no cookies and does not track visits."
+      },
+      "map": {
+        "title": "Google map",
+        "text": "The Contact section shows a Google map. When it loads, Google receives your IP address and may set its own cookies, under its own privacy policy."
+      },
+      "rights": {
+        "title": "Your rights",
+        "text": "You can ask to see, correct or delete your data. Call us at {{phone}}. You also have the right to contact the Serbian Commissioner for Information of Public Importance and Personal Data Protection."
+      }
+    }
+  },
+  "notFound": {
+    "title": "This page has been towed away",
+    "text": "The page you are looking for does not exist or has moved. Check the address or go back to the home page.",
+    "home": "Back to the home page",
+    "scene": "Drawing: a car on a yellow tow truck, ready to leave."
+  }
+}

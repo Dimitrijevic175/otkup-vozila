@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+@import '@fontsource-variable/instrument-sans/wght.css';
+@import '@fontsource/libre-franklin/800-italic.css';
+
+/* System fonts scaled to the web fonts' measured widths, so the font swap doesn't move the page. */
+@font-face {
+  font-family: 'Libre Franklin Fallback';
+  src: local('Arial Bold Italic');
+  font-style: italic;
+  font-weight: 600 900;
+  size-adjust: 100%;
+  ascent-override: 96.6%;
+  descent-override: 24.6%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Instrument Sans Fallback';
+  src: local('Arial');
+  font-weight: 400 700;
+  size-adjust: 101.2%;
+  ascent-override: 95.8%;
+  descent-override: 24.7%;
+  line-gap-override: 0%;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --ease-out-ui: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --ease-in-out-ui: cubic-bezier(0.77, 0, 0.175, 1);
+  --font-heading: 'Libre Franklin', 'Libre Franklin Fallback', Arial, sans-serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans Fallback', system-ui, sans-serif;
+  --color-cable: var(--cable);
+  --color-cable-strand: var(--cable-strand);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* Black canvas, warm greys and the tow-truck yellow of the logo. Dark only: <html> keeps the `dark` class for shadcn's `dark:` variants. */
+:root {
+  color-scheme: dark;
+  --background: #000000;
+  --foreground: #f4f2ec;
+  --card: #171715;
+  --card-foreground: #f4f2ec;
+  --popover: #171715;
+  --popover-foreground: #f4f2ec;
+  --primary: #ffcc00;
+  --primary-foreground: #1a1500;
+  --secondary: #262623;
+  --secondary-foreground: #f4f2ec;
+  --muted: #262623;
+  --muted-foreground: #a9a69c;
+  --accent: #262623;
+  --accent-foreground: #f4f2ec;
+  --destructive: #ff8a7a;
+  --border: #33332f;
+  --input: #6f6d65;
+  --ring: #ffe27a;
+  --cable: #55534d;
+  --cable-strand: #a9a69c;
+  --radius: 0.875rem;
+}
+
+@layer base {
+  /* Serbian HTML waiting to be replaced by the English app (see index.html and app-root.tsx). */
+  html[lang='en'] #root[data-page] {
+    visibility: hidden;
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans;
+    scroll-padding-top: 5rem;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply min-h-dvh bg-background text-foreground antialiased;
+    /* Keeps text out from under the notch when a phone is held sideways. */
+    padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    /* The logo's lettering: heavy, slanted, always italic. */
+    @apply font-heading font-extrabold italic;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    overflow-wrap: break-word;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    /* Set by useScrollToHash once the page has loaded. */
+    html[data-smooth] {
+      scroll-behavior: smooth;
+    }
+  }
+}
+
+/*
+ * One-shot entrance: fade + rise. Tune per element with
+ * [--enter-delay:90ms] [--enter-distance:10px] [--enter-duration:500ms].
+ * [--enter-opacity:1] rises without the fade: for the hero title, readable at first paint.
+ * Reduced motion collapses the sequence: no movement, no delays, a short fade together.
+ */
+@keyframes enter-rise {
+  from {
+    opacity: var(--enter-opacity, 0);
+    translate: 0 var(--enter-distance, 12px);
+  }
+}
+
+@keyframes enter-fade {
+  from {
+    opacity: var(--enter-opacity, 0);
+  }
+}
+
+@utility enter {
+  animation: enter-rise var(--enter-duration, 500ms) var(--ease-out-ui) var(--enter-delay, 0ms) both;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: enter-fade 200ms ease both;
+  }
+}
+
+/* Draws an outline once on load. Needs pathLength={1}. */
+@keyframes line-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+}
+@utility line-draw {
+  stroke-dasharray: 1;
+  animation: line-draw 1100ms var(--ease-in-out-ui) 200ms both;
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+/* A twisted steel cable drawn with CSS, for straight vertical runs. */
+@utility cable-rope {
+  background: repeating-linear-gradient(-35deg, var(--cable-strand) 0 2px, var(--cable) 2px 5px);
+}
