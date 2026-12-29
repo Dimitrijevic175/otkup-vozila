@@ -10,6 +10,7 @@
     "process": "Kako funkcioniše",
     "about": "O nama",
     "faq": "Česta pitanja",
+    "reviews": "Recenzije",
     "contact": "Kontakt",
     "openMenu": "Otvori meni",
     "closeMenu": "Zatvori meni",
@@ -149,6 +150,12 @@
         "answer": "Procena, dogovor i isplata često se završe istog dana. Tačno vreme zavisi od toga gde se vozilo nalazi i da li su dokumenta spremna."
       }
     }
+  },
+  "reviews": {
+    "title": "Šta kažu klijenti",
+    "quote": "„{{text}}”",
+    "rating": "Ocena: {{rating}} od 5",
+    "unsigned": "Nedostaje ime klijenta"
   },
   "contact": {
     "title": "Kontakt",

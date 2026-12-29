@@ -30,7 +30,7 @@ export function Navbar() {
             <a
               key={key}
               href={href}
-              className="flex h-11 items-center rounded-full px-3 text-[0.9375rem] whitespace-nowrap text-muted-foreground transition-colors duration-150 hover:text-foreground xl:px-4"
+              className="flex h-11 items-center rounded-full px-1.5 text-sm whitespace-nowrap text-muted-foreground transition-colors duration-150 hover:text-foreground xl:px-4 xl:text-[0.9375rem]"
             >
               {t(key)}
             </a>
