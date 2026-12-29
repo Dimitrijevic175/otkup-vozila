@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="sr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Otkup havarisanih, ispravnih i neispravnih vozila i vozila bez prava na registraciju. Brzo, pošteno, bez komplikacija."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Brzi otkup automobila" />
+    <meta property="og:locale" content="sr_RS" />
+    <meta property="og:title" content="Brzi otkup automobila" />
+    <meta property="og:description" content="Brzo, pošteno, bez komplikacija." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- The two fonts of the first screen, so they load together with the script and not after it. -->
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="/node_modules/@fontsource-variable/instrument-sans/files/instrument-sans-latin-wght-normal.woff2"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href="/node_modules/@fontsource/libre-franklin/files/libre-franklin-latin-800-italic.woff2"
+    />
+    <!-- The HTML is Serbian. index.css hides it for a visitor who chose English until the app renders.
+         Its hash is in vercel.json; the build stops if they differ. -->
+    <!-- prettier-ignore -->
+    <script>try{if(localStorage.lang==='en')document.documentElement.lang='en'}catch{}</script>
+    <title>Brzi otkup automobila</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
