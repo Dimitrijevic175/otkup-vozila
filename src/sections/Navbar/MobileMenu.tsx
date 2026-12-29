@@ -50,7 +50,7 @@ export function MobileMenu() {
               key={key}
               href={href}
               onClick={() => setOpen(false)}
-              className="flex min-h-13 items-center rounded-md text-xl transition-colors duration-150 active:text-primary"
+              className="flex min-h-13 items-center rounded-md text-xl transition-colors duration-150 active:text-highlight"
             >
               {t(key)}
             </a>

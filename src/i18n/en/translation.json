@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Brzi otkup automobila – we buy cars",
+    "title": "Otkup Vozila Mitković – we buy cars",
     "description": "We buy damaged, working and non-working vehicles, and vehicles that cannot be registered. Fast, fair, no hassle."
   },
   "nav": {
     "label": "Main navigation",
-    "home": "Brzi otkup automobila, home",
+    "home": "Otkup Vozila Mitković, home",
     "vehicles": "What we buy",
     "process": "How it works",
     "about": "About us",
@@ -15,23 +15,22 @@
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
     "menu": "Menu",
+    "switchTheme": "Switch between light and dark background",
     "switchLanguage": "SR, Prebaci na srpski",
     "skip": "Skip to content",
     "call": "Call {{phone}}"
   },
   "hero": {
-    "titleStart": "We buy",
-    "titleAccent": "your car",
-    "subtitle": "Fast. Fair. No hassle.",
-    "badgePrice": "Up to €5,000",
-    "badgeText": "Free valuation and towing",
+    "title": "We buy cars.",
+    "callTitle": "Call",
+    "subtitle": "Tell us the make, year and condition. You get an offer in the same call, and we come to collect the car.",
     "call": "Call now",
     "offer": "Get an offer",
-    "scene": "Drawing: a yellow tow truck loads a wrecked car and drives it away.",
-    "story": {
-      "wreck": "Wrecked car?",
-      "tow": "We come and get it.",
-      "paid": "Paid right away"
+    "kinds": {
+      "cars": "Cars",
+      "vans": "Vans",
+      "damaged": "Damaged vehicles",
+      "broken": "Broken-down vehicles"
     }
   },
   "vehicles": {
@@ -41,21 +40,21 @@
       "damaged": {
         "title": "Damaged vehicles",
         "text": "Damaged or written off in a road accident.",
-        "alt": "White car with a broken front bumper"
+        "alt": "Silver Dacia Sandero with a crushed roof and a smashed rear window"
       },
       "working": {
         "title": "Working vehicles",
         "text": "Cars in running order that you want to sell quickly.",
-        "alt": "Black estate car parked on gravel"
+        "alt": "Peugeot 407 estate parked on a street"
       },
       "broken": {
         "title": "Non-working vehicles",
         "text": "Broken down or missing parts. They don’t have to drive, we come and get them.",
-        "alt": "Old red Lada with a front wheel missing"
+        "alt": "Blue Opel Astra with a flat tyre on a tow truck"
       },
       "unregistered": {
         "title": "Vehicles that cannot be registered",
-        "text": "Old vehicles and vehicles that no longer have plates.",
+        "text": "Old vehicles and any others that cannot be registered.",
         "alt": "Old blue Zastava 101 overgrown with weeds"
       }
     }
@@ -107,10 +106,10 @@
   },
   "about": {
     "title": "About us",
-    "lead": "Brzi otkup automobila is a reliable company that buys vehicles of every kind, quickly and safely.",
+    "lead": "Otkup Vozila Mitković is a reliable company that buys vehicles of every kind, quickly and safely.",
     "goal": "Our goal is to give you a fair offer, professional service and full discretion in the shortest time possible.",
     "whyTitle": "Why us?",
-    "why": "Because we understand your situation. Whether the vehicle was destroyed in an accident, is old, does not run or has no plates, we are here to help.",
+    "why": "Because we understand your situation. Whether the vehicle was destroyed in an accident, is old, does not run or cannot be registered, we are here to help.",
     "motto": "Your trust, our mission."
   },
   "faq": {
@@ -130,8 +129,8 @@
         "answer": "Yes, even when the vehicle can no longer be driven. Send us a short description of the damage and we will make you an offer."
       },
       "registration": {
-        "question": "What if the car is not registered or has no plates?",
-        "answer": "That is not a problem. We also buy vehicles whose registration has expired and vehicles that cannot be registered."
+        "question": "What if the car is not registered or cannot be registered?",
+        "answer": "That is not a problem. We also buy vehicles whose registration has expired and those that can no longer be registered."
       },
       "documents": {
         "question": "Which documents do I need?",
@@ -169,18 +168,18 @@
     "write": "Send a message"
   },
   "footer": {
-    "rights": "Brzi otkup automobila",
+    "rights": "Otkup Vozila Mitković",
     "legal": "Terms of use and privacy"
   },
   "legal": {
     "title": "Terms of use and privacy",
-    "description": "Terms of use and privacy information for the Brzi otkup automobila website.",
+    "description": "Terms of use and privacy information for the Otkup Vozila Mitković website.",
     "photosTitle": "Photos",
-    "photos": "The vehicle photos are cropped, their colours are adjusted and the plates are blurred. Authors and licences:",
+    "photos": "The vehicle photos are cropped and the plates are blurred. Photos by other authors (their colours are adjusted too) and their licences:",
     "sections": {
       "operator": {
         "title": "Who runs this site",
-        "text": "This site is run by Brzi otkup automobila, {{address}}. For any questions, call {{phone}}. By using the site you accept these terms."
+        "text": "This site is run by Otkup Vozila Mitković, {{address}}. For any questions, call {{phone}}. By using the site you accept these terms."
       },
       "offer": {
         "title": "Offers and prices",
@@ -196,7 +195,7 @@
       },
       "language": {
         "title": "What the site remembers",
-        "text": "If you change the language, your choice is saved only in your browser. The site itself sets no cookies and does not track visits."
+        "text": "If you change the language or the background (light or dark), your choice is saved only in your browser. The site itself sets no cookies and does not track visits."
       },
       "map": {
         "title": "Google map",

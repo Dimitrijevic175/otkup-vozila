@@ -47,7 +47,7 @@ export function Benefits() {
               <Icon
                 aria-hidden="true"
                 strokeWidth={1.5}
-                className="size-[min(2.25rem,10vw)] shrink-0 text-primary lg:size-14"
+                className="size-[min(2.25rem,10vw)] shrink-0 text-highlight lg:size-14"
               />
               <div className="flex min-w-0 flex-col gap-1.5">
                 <h3 className="text-[min(1.625rem,8vw)] leading-tight lg:text-4xl">

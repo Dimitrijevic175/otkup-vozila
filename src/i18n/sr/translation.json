@@ -1,11 +1,11 @@
 {
   "meta": {
-    "title": "Brzi otkup automobila",
+    "title": "Otkup Vozila Mitković",
     "description": "Otkup havarisanih, ispravnih i neispravnih vozila i vozila bez prava na registraciju. Brzo, pošteno, bez komplikacija."
   },
   "nav": {
     "label": "Glavna navigacija",
-    "home": "Brzi otkup automobila, početna",
+    "home": "Otkup Vozila Mitković, početna",
     "vehicles": "Šta otkupljujemo",
     "process": "Kako funkcioniše",
     "about": "O nama",
@@ -15,23 +15,22 @@
     "openMenu": "Otvori meni",
     "closeMenu": "Zatvori meni",
     "menu": "Meni",
+    "switchTheme": "Promeni svetlu ili tamnu pozadinu",
     "switchLanguage": "EN, switch to English",
     "skip": "Pređi na sadržaj",
     "call": "Pozovite {{phone}}"
   },
   "hero": {
-    "titleStart": "Otkup",
-    "titleAccent": "automobila",
-    "subtitle": "Brzo. Pošteno. Bez komplikacija.",
-    "badgePrice": "Do 5.000 €",
-    "badgeText": "Besplatna procena i prevoz",
+    "title": "Otkup vozila.",
+    "callTitle": "Zovite",
+    "subtitle": "Recite nam marku, godište i stanje vozila. Ponudu dobijate u istom razgovoru, a po auto dolazimo mi.",
     "call": "Pozovite odmah",
-    "offer": "Tražite ponudu",
-    "scene": "Crtež: žuti šleper preuzima havarisan automobil i odvozi ga.",
-    "story": {
-      "wreck": "Havarisan auto?",
-      "tow": "Dolazimo po njega.",
-      "paid": "Isplata odmah"
+    "offer": "Zatražite ponudu",
+    "kinds": {
+      "cars": "Automobili",
+      "vans": "Kombiji",
+      "damaged": "Oštećena vozila",
+      "broken": "Vozila u kvaru"
     }
   },
   "vehicles": {
@@ -41,21 +40,21 @@
       "damaged": {
         "title": "Havarisana vozila",
         "text": "Oštećena ili uništena u saobraćajnoj nesreći.",
-        "alt": "Beli automobil sa polomljenim prednjim branikom"
+        "alt": "Srebrna Dacia Sandero sa ulubljenim krovom i razbijenim zadnjim staklom"
       },
       "working": {
         "title": "Ispravna vozila",
         "text": "Automobili u voznom stanju koje želite brzo da prodate.",
-        "alt": "Crni karavan parkiran na šljunku"
+        "alt": "Peugeot 407 karavan parkiran na ulici"
       },
       "broken": {
         "title": "Neispravna vozila",
         "text": "U kvaru ili bez delova. Ne moraju da se voze, dolazimo po njih.",
-        "alt": "Stara crvena Lada bez prednjeg točka"
+        "alt": "Plava Opel Astra sa ispuštenom gumom na šleperu"
       },
       "unregistered": {
         "title": "Vozila bez prava na registraciju",
-        "text": "Stara vozila i vozila koja više nemaju tablice.",
+        "text": "Stara vozila i sva druga bez prava na registraciju.",
         "alt": "Stara plava Zastava 101 zarasla u travu"
       }
     }
@@ -107,10 +106,10 @@
   },
   "about": {
     "title": "O nama",
-    "lead": "Brzi otkup automobila je pouzdana firma koja se bavi brzim i sigurnim otkupom svih vrsta vozila.",
+    "lead": "Otkup Vozila Mitković je pouzdana firma koja se bavi brzim i sigurnim otkupom svih vrsta vozila.",
     "goal": "Naš cilj je da vam u najkraćem roku pružimo fer ponudu, profesionalnu uslugu i maksimalnu diskreciju.",
     "whyTitle": "Zašto baš mi?",
-    "why": "Zato što razumemo vašu situaciju. Bilo da je vozilo uništeno u saobraćajnoj nesreći, staro, neispravno ili nema tablice, tu smo da vam pomognemo.",
+    "why": "Zato što razumemo vašu situaciju. Bilo da je vozilo uništeno u saobraćajnoj nesreći, staro, neispravno ili bez prava na registraciju, tu smo da vam pomognemo.",
     "motto": "Vaše poverenje, naša misija."
   },
   "faq": {
@@ -130,8 +129,8 @@
         "answer": "Da, i kada vozilo više ne može da se vozi. Pošaljite nam kratak opis oštećenja, pa ćemo vam dati ponudu."
       },
       "registration": {
-        "question": "Šta ako auto nije registrovan ili nema tablice?",
-        "answer": "To nije prepreka. Otkupljujemo i vozila kojima je registracija istekla i vozila bez prava na registraciju."
+        "question": "Šta ako je auto neregistrovan ili bez prava na registraciju?",
+        "answer": "To nije prepreka. Otkupljujemo i vozila kojima je registracija istekla i ona koja više ne mogu da se registruju."
       },
       "documents": {
         "question": "Koja dokumenta su mi potrebna?",
@@ -169,18 +168,18 @@
     "write": "Pošaljite poruku"
   },
   "footer": {
-    "rights": "Brzi otkup automobila",
+    "rights": "Otkup Vozila Mitković",
     "legal": "Pravila korišćenja i privatnost"
   },
   "legal": {
     "title": "Pravila korišćenja i privatnost",
-    "description": "Pravila korišćenja sajta Brzi otkup automobila i podaci o privatnosti.",
+    "description": "Pravila korišćenja sajta Otkup Vozila Mitković i podaci o privatnosti.",
     "photosTitle": "Fotografije",
-    "photos": "Fotografije vozila su isečene, boje su im izmenjene, a tablice zamućene. Autori i licence:",
+    "photos": "Fotografije vozila su isečene, a tablice zamućene. Fotografije drugih autora (izmenjene su im i boje) i njihove licence:",
     "sections": {
       "operator": {
         "title": "Ko vodi sajt",
-        "text": "Sajt vodi Brzi otkup automobila, {{address}}. Za sva pitanja pozovite {{phone}}. Korišćenjem sajta prihvatate ova pravila."
+        "text": "Sajt vodi Otkup Vozila Mitković, {{address}}. Za sva pitanja pozovite {{phone}}. Korišćenjem sajta prihvatate ova pravila."
       },
       "offer": {
         "title": "Ponude i cene",
@@ -196,7 +195,7 @@
       },
       "language": {
         "title": "Šta sajt pamti",
-        "text": "Ako promenite jezik, vaš izbor se čuva samo u vašem pregledaču. Sajt sam ne postavlja kolačiće i ne prati posete."
+        "text": "Ako promenite jezik ili pozadinu (svetlu ili tamnu), vaš izbor se čuva samo u vašem pregledaču. Sajt sam ne postavlja kolačiće i ne prati posete."
       },
       "map": {
         "title": "Google mapa",
