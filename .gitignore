@@ -30,3 +30,9 @@ dist-ssr
 # Windows junctions into .agents/skills (absolute paths, see CLAUDE.md)
 .claude/skills
 .claude/settings.local.json
+
+# Notes and AI tools: kept on this computer only, the site does not need them
+*.md
+.agents/
+.claude/
+skills-lock.json
