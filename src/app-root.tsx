@@ -5,7 +5,10 @@ import { BrowserRouter } from 'react-router-dom'
 
 import { routes } from '@/config/routes'
 import i18n from '@/i18n'
+import { followSystemTheme } from '@/lib/theme'
 import App from './App'
+
+followSystemTheme()
 
 const root = document.getElementById('root')!
 const app = (

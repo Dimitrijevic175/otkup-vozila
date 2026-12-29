@@ -3,22 +3,22 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#000000" />
     <meta
       name="description"
       content="Otkup havarisanih, ispravnih i neispravnih vozila i vozila bez prava na registraciju. Brzo, pošteno, bez komplikacija."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Brzi otkup automobila" />
+    <meta property="og:site_name" content="Otkup Vozila Mitković" />
     <meta property="og:locale" content="sr_RS" />
-    <meta property="og:title" content="Brzi otkup automobila" />
+    <meta property="og:title" content="Otkup Vozila Mitković" />
     <meta property="og:description" content="Brzo, pošteno, bez komplikacija." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <!-- The two fonts of the first screen, so they load together with the script and not after it. -->
+    <!-- The fonts of the first screen, so they load together with the script and not after it. -->
     <link
       rel="preload"
       as="font"
@@ -31,13 +31,16 @@
       as="font"
       type="font/woff2"
       crossorigin
-      href="/node_modules/@fontsource/libre-franklin/files/libre-franklin-latin-800-italic.woff2"
+      href="/node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2"
     />
-    <!-- The HTML is Serbian. index.css hides it for a visitor who chose English until the app renders.
-         Its hash is in vercel.json; the build stops if they differ. -->
+    <!-- Runs before the first paint. Language: the HTML is Serbian, so index.css hides it for a visitor
+         who chose English until the app renders. Theme: the visitor's choice, otherwise the device's
+         (the rest is in src/lib/theme.ts). Screen height: on touch screens `--svh` is fixed in
+         pixels until the width changes, because browsers inside apps such as Viber and Facebook resize
+         even svh when their address bar hides, and the hero would resize while scrolling. Its hash is in vercel.json; the build stops if they differ. -->
     <!-- prettier-ignore -->
-    <script>try{if(localStorage.lang==='en')document.documentElement.lang='en'}catch{}</script>
-    <title>Brzi otkup automobila</title>
+    <script>{let h=document.documentElement,t;try{if(localStorage.lang==='en')h.lang='en';t=localStorage.theme}catch{}if(t?t==='light':!matchMedia('(prefers-color-scheme: dark)').matches){h.classList.remove('dark');document.querySelector('[name=theme-color]').content='#ffffff'}if(matchMedia('(pointer: coarse)').matches){let w,f=()=>{if(w===innerWidth)return;w=innerWidth;let p=document.createElement('div');p.style.cssText='position:absolute;visibility:hidden;height:100svh';h.append(p);let s=p.offsetHeight;p.remove();if(s)h.style.setProperty('--svh',s/100+'px')};f();addEventListener('resize',f)}}</script>
+    <title>Otkup Vozila Mitković</title>
   </head>
   <body>
     <div id="root"></div>

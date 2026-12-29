@@ -4,40 +4,32 @@ import { useTranslation } from 'react-i18next'
 import { ButtonLink } from '@/components/ButtonLink'
 import { sectionIds } from '@/config/routes'
 import { site } from '@/config/site'
-import { useTowStory } from '@/hooks/Hero/useTowStory'
-import { TowScene } from './TowScene'
-import { towStory } from './towStory'
+import { FloatingBrands } from './FloatingBrands'
+import { PhonePlate } from './PhonePlate'
 
-const firstFrame = towStory(0)
+const kinds = ['cars', 'vans', 'damaged', 'broken'] as const
 
-/** The section is taller than the screen; its content stays pinned while scrolling plays the story. */
+/** Fills exactly one screen, on phones too: sizes follow the screen's width and height (`--svh`). */
 export function Hero() {
   const { t } = useTranslation()
-  const ref = useTowStory()
-  const button = 'px-3 text-[0.9375rem] max-[22rem]:text-sm sm:px-7 sm:text-base'
+  const button =
+    'rounded-lg px-3 text-[0.9375rem] max-[22rem]:text-sm max-sm:h-[clamp(2.75rem,calc(var(--svh)*8),3.25rem)] sm:px-7 sm:text-base'
 
   return (
-    <section
-      ref={ref}
-      data-phase={firstFrame.phase}
-      className="group h-[240svh] motion-reduce:h-auto lg:h-[280svh] lg:motion-reduce:h-auto [@media(max-height:33rem)]:h-auto"
-    >
-      <div className="sticky top-0 flex h-svh flex-col overflow-hidden pt-24 lg:pt-32 [@media(max-height:33rem)]:static [@media(max-height:33rem)]:h-auto">
-        <div className="flex flex-col items-center gap-4 px-5 text-center lg:gap-6">
-          <h1 className="enter text-[min(16vw,5.75rem)] leading-[0.95] [--enter-distance:18px] [--enter-duration:700ms] [--enter-opacity:1] lg:text-[clamp(5rem,8.4vw,9.5rem)] [@media(max-height:33rem)]:text-[min(3rem,10vw)]">
-            {t('hero.titleStart')}{' '}
-            <span className="max-lg:block [@media(max-height:33rem)]:inline">
-              {t('hero.titleAccent')}
+    <section className="flex min-h-[calc(var(--svh)*100)] flex-col overflow-clip bg-background">
+      <div className="relative flex flex-1 flex-col pt-[calc(max(0.75rem,env(safe-area-inset-top))+4.75rem)]">
+        <div className="relative z-1 mx-auto flex w-[calc(100%-2.5rem)] max-w-[101.2rem] flex-col gap-[min(1.25rem,calc(var(--svh)*2.2))] lg:my-auto lg:w-[92%] lg:gap-[min(2rem,calc(var(--svh)*3.5))] lg:pb-[calc(var(--svh)*4)]">
+          <h1 className="flex enter flex-col gap-[0.12em] font-condensed text-[min(17.5vw,calc(var(--svh)*11),8rem)] leading-[0.95] font-bold tracking-[-0.01em] not-italic [--enter-distance:18px] [--enter-duration:700ms] [--enter-opacity:1] lg:text-[min(8.4vw,calc(var(--svh)*18),9.5rem)]">
+            <span>{t('hero.title')}</span>
+            <span className="flex flex-col gap-[0.12em] lg:flex-row lg:items-center lg:gap-[0.22em]">
+              <span>{t('hero.callTitle')}</span>
+              <PhonePlate className="text-[min(15.4vw,calc(var(--svh)*11),8rem)] tracking-[0.01em] lg:text-[0.86em]" />
             </span>
           </h1>
-          <p className="enter text-lg text-muted-foreground [--enter-delay:110ms] lg:text-2xl">
+          <p className="max-w-[27em] enter text-[clamp(0.875rem,calc(var(--svh)*2.5),1rem)] text-pretty [--enter-delay:110ms] sm:text-lg lg:text-xl">
             {t('hero.subtitle')}
           </p>
-          <p className="flex enter flex-wrap items-center justify-center gap-x-2.5 rounded-full border px-4 py-1.5 text-sm [--enter-delay:170ms] [--enter-distance:0px] max-[22rem]:px-3 max-[22rem]:text-xs lg:text-base">
-            <strong className="font-semibold text-primary">{t('hero.badgePrice')}</strong>
-            <span>{t('hero.badgeText')}</span>
-          </p>
-          <div className="grid w-full max-w-sm enter grid-cols-[repeat(auto-fit,minmax(min(100%,8rem),1fr))] gap-3 [--enter-delay:230ms] [--enter-distance:8px]">
+          <div className="grid w-full max-w-sm enter grid-cols-2 gap-3 [--enter-delay:170ms] [--enter-distance:8px] lg:max-w-md">
             <ButtonLink href={site.phone.href} size="xl" className={button}>
               <PhoneIcon
                 data-icon="inline-start"
@@ -49,26 +41,28 @@ export function Hero() {
             <ButtonLink
               href={`#${sectionIds.contact}`}
               size="xl"
-              variant="secondary"
-              className={button}
+              variant="outline"
+              className={`border-foreground/60 bg-transparent dark:border-foreground/60 dark:bg-transparent ${button}`}
             >
               {t('hero.offer')}
             </ButtonLink>
           </div>
         </div>
+        <FloatingBrands className="relative mx-5 my-[min(0.5rem,calc(var(--svh)*0.9))] min-h-[clamp(3.5rem,calc(var(--svh)*11),5rem)] flex-1 enter [--enter-delay:230ms] [--enter-distance:0px] lg:absolute lg:inset-0 lg:top-20 lg:m-0" />
+      </div>
 
-        <div className="relative flex min-h-0 flex-1 flex-col justify-end pb-[max(1rem,env(safe-area-inset-bottom))] lg:pb-6">
-          <div className="relative h-[min(49vw,24rem)] max-h-[calc(100%-2.5rem)] [@media(max-height:33rem)]:mt-8 [@media(max-height:33rem)]:max-h-none">
-            <TowScene label={t('hero.scene')} frame={firstFrame} />
-            <p className="absolute inset-x-0 bottom-[16%] text-center font-heading text-[min(3rem,12vw)] leading-none font-extrabold tracking-tight text-primary italic opacity-0 transition-opacity duration-300 group-data-[phase=paid]:opacity-100 lg:text-8xl">
-              {t('hero.story.paid')}
-            </p>
-          </div>
-          <div className="grid h-10 place-items-center text-center text-base text-muted-foreground *:col-start-1 *:row-start-1 *:opacity-0 *:transition-opacity *:duration-200 lg:text-lg">
-            <p className="group-data-[phase=wreck]:opacity-100">{t('hero.story.wreck')}</p>
-            <p className="group-data-[phase=tow]:opacity-100">{t('hero.story.tow')}</p>
-          </div>
-        </div>
+      <div className="bg-card pb-[env(safe-area-inset-bottom)]">
+        <ul
+          role="list"
+          className="mx-auto grid w-[calc(100%-2.5rem)] max-w-[101.2rem] grid-cols-2 gap-x-4 gap-y-1 py-[clamp(0.5rem,calc(var(--svh)*1.7),0.75rem)] text-sm font-medium max-[22rem]:text-xs sm:grid-cols-4 lg:w-[92%] lg:py-6 lg:text-lg"
+        >
+          {kinds.map((kind) => (
+            <li key={kind} className="flex items-center gap-2.5 lg:gap-4">
+              <span aria-hidden="true" className="h-0.5 w-5 shrink-0 bg-primary lg:w-12" />
+              {t(`hero.kinds.${kind}`)}
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   )

@@ -56,11 +56,11 @@ export function Contact() {
               >
                 <Icon
                   aria-hidden="true"
-                  className="size-[min(1.75rem,8vw)] shrink-0 text-primary lg:size-8"
+                  className="size-[min(1.75rem,8vw)] shrink-0 text-highlight lg:size-8"
                 />
                 <span className="flex min-w-0 flex-col gap-0.5">
                   <span className="text-muted-foreground lg:text-lg">{t(`contact.${key}`)}</span>
-                  <span className="text-[min(1.375rem,6.5vw)] leading-tight font-medium transition-colors duration-150 group-hover:text-primary group-active:text-primary lg:text-3xl">
+                  <span className="text-[min(1.375rem,6.5vw)] leading-tight font-medium transition-colors duration-150 group-hover:text-highlight group-active:text-highlight lg:text-3xl">
                     {value}
                   </span>
                 </span>

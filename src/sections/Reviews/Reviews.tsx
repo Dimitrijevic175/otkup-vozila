@@ -39,7 +39,7 @@ export function Reviews() {
                   <StarIcon
                     key={star}
                     aria-hidden="true"
-                    className="size-5 fill-primary text-primary lg:size-6"
+                    className="size-5 fill-primary text-highlight lg:size-6"
                   />
                 ))}
               </div>
@@ -54,7 +54,9 @@ export function Reviews() {
                 {t('reviews.quote', { text: text[language] })}
               </blockquote>
               <figcaption className="flex flex-col text-base wrap-anywhere lg:text-lg">
-                <span className="font-semibold text-primary">{name || t('reviews.unsigned')}</span>
+                <span className="font-semibold text-highlight">
+                  {name || t('reviews.unsigned')}
+                </span>
                 {detail && <span className="text-muted-foreground">{detail}</span>}
               </figcaption>
             </figure>
