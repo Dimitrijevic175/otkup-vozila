@@ -13,6 +13,7 @@ import { ThemeSwitch } from './ThemeSwitch'
 export function Navbar() {
   const { t } = useTranslation()
 
+  // The links need 1280px in Serbian; narrower screens get the menu button.
   // With very large text the phone button gives way to the logo; the hero has the same button.
   return (
     <header className="@container fixed inset-x-0 top-[max(0.75rem,env(safe-area-inset-top))] z-40 pr-[max(0.75rem,env(safe-area-inset-right))] pl-[max(0.75rem,env(safe-area-inset-left))] lg:px-0">
@@ -24,12 +25,12 @@ export function Navbar() {
         >
           <Logo className="h-10 min-w-0 max-[22rem]:h-8" />
         </a>
-        <nav aria-label={t('nav.label')} className="mr-auto hidden lg:flex">
+        <nav aria-label={t('nav.label')} className="mr-auto hidden xl:flex">
           {navItems.map(({ key, href }) => (
             <a
               key={key}
               href={href}
-              className="flex h-11 items-center rounded-full px-1.5 text-sm whitespace-nowrap text-muted-foreground transition-colors duration-150 hover:text-foreground xl:px-4 xl:text-[0.9375rem]"
+              className="flex h-11 items-center rounded-full px-2.25 text-[0.9375rem] whitespace-nowrap text-muted-foreground transition-colors duration-150 hover:text-foreground min-[90rem]:px-4"
             >
               {t(key)}
             </a>

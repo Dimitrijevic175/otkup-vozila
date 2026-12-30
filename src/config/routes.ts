@@ -11,5 +11,6 @@ export const sectionIds = {
   about: 'o-nama',
   faq: 'cesta-pitanja',
   reviews: 'recenzije',
+  towing: 'slep-sluzba',
   contact: 'kontakt',
 } as const

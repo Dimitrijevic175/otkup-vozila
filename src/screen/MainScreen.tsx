@@ -3,6 +3,7 @@ import { Suspense } from 'react'
 import { useScrollToHash } from '@/hooks/shared/useScrollToHash'
 import { useTranslation } from 'react-i18next'
 
+import { site } from '@/config/site'
 import { useDocumentMeta } from '@/hooks/useDocumentMeta'
 import { About } from '@/sections/About/About'
 import { Benefits } from '@/sections/Benefits/Benefits'
@@ -11,6 +12,7 @@ import { Faq } from '@/sections/Faq/Faq'
 import { Hero } from '@/sections/Hero/Hero'
 import { Process } from '@/sections/Process/Process'
 import { Reviews } from '@/sections/Reviews/Reviews'
+import { TowService } from '@/sections/TowService/TowService'
 import { Vehicles } from '@/sections/Vehicles/Vehicles'
 import { PageLayout } from './PageLayout'
 
@@ -21,7 +23,7 @@ import { PageLayout } from './PageLayout'
 export function MainScreen() {
   useScrollToHash()
   const { t } = useTranslation()
-  useDocumentMeta(t('meta.title'), t('meta.description'))
+  useDocumentMeta(t('meta.title'), t('meta.description', { phone: site.phone.display }))
 
   return (
     <PageLayout>
@@ -43,6 +45,9 @@ export function MainScreen() {
       </Suspense>
       <Suspense>
         <Reviews />
+      </Suspense>
+      <Suspense>
+        <TowService />
       </Suspense>
       <Suspense>
         <Contact />

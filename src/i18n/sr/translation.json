@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Otkup Vozila Mitković",
-    "description": "Otkup havarisanih, ispravnih i neispravnih vozila i vozila bez prava na registraciju. Brzo, pošteno, bez komplikacija."
+    "description": "Otkup vozila u bilo kom stanju: havarisanih, neispravnih, ispravnih i onih bez prava na registraciju. Isplata odmah, prevoz besplatan. Pozovite {{phone}}."
   },
   "nav": {
     "label": "Glavna navigacija",
@@ -11,6 +11,7 @@
     "about": "O nama",
     "faq": "Česta pitanja",
     "reviews": "Recenzije",
+    "towing": "Šlep služba",
     "contact": "Kontakt",
     "openMenu": "Otvori meni",
     "closeMenu": "Zatvori meni",
@@ -142,7 +143,7 @@
       },
       "transport": {
         "question": "Da li dolazite po vozilo i koliko to košta?",
-        "answer": "Dolazimo na vašu adresu i vozilo odvozimo šleperom. Prevoz je besplatan."
+        "answer": "Dolazimo na vašu adresu i vozilo odvozimo šlep službom. Prevoz je besplatan."
       },
       "duration": {
         "question": "Koliko traje ceo proces?",
@@ -155,6 +156,11 @@
     "quote": "„{{text}}”",
     "rating": "Ocena: {{rating}} od 5",
     "unsigned": "Nedostaje ime klijenta"
+  },
+  "towing": {
+    "title": "Šlep služba",
+    "text": "Pružamo brzu i pouzdanu uslugu šlepovanja vozila, bez obzira na to da li je u pitanju kvar ili saobraćajna nezgoda, na teritoriji Beograda po veoma pristupačnim cenama.",
+    "scene": "Crtež: žuti šlep utovara havarisan automobil i odvozi ga kući."
   },
   "contact": {
     "title": "Kontakt",

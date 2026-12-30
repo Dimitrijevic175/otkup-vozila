@@ -12,7 +12,7 @@ export function PhonePlate({ className }: { className?: string }) {
         className="flex w-[0.46em] shrink-0 items-end justify-center bg-plate-band pb-[0.1em] text-plate"
       >
         <span className="text-[0.22em] tracking-normal">SRB</span>
-      </span>
+      </span>{' '}
       <span className="px-[0.16em] pt-[0.07em] pb-[0.11em]">{site.phone.display}</span>
     </a>
   )
