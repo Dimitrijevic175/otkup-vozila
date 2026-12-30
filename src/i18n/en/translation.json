@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Otkup Vozila Mitković – we buy cars",
-    "description": "We buy damaged, working and non-working vehicles, and vehicles that cannot be registered. Fast, fair, no hassle."
+    "description": "We buy vehicles in any condition: damaged, non-working, working and those that cannot be registered. Paid right away, free towing. Call {{phone}}."
   },
   "nav": {
     "label": "Main navigation",
@@ -11,6 +11,7 @@
     "about": "About us",
     "faq": "FAQ",
     "reviews": "Reviews",
+    "towing": "Towing",
     "contact": "Contact",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -155,6 +156,11 @@
     "quote": "“{{text}}”",
     "rating": "Rating: {{rating}} out of 5",
     "unsigned": "Client name missing"
+  },
+  "towing": {
+    "title": "Towing service",
+    "text": "We provide fast and reliable vehicle towing across Belgrade, whether it is a breakdown or a road accident, at very affordable prices.",
+    "scene": "Drawing: a yellow tow truck loads a wrecked car and takes it home."
   },
   "contact": {
     "title": "Contact",

@@ -9,7 +9,11 @@ import { PhonePlate } from './PhonePlate'
 
 const kinds = ['cars', 'vans', 'damaged', 'broken'] as const
 
-/** Fills exactly one screen, on phones too: sizes follow the screen's width and height (`--svh`). */
+/**
+ * Fills exactly one screen, on phones too: sizes follow the screen's width and height (`--svh`).
+ * `data-nosnippet` keeps Google from describing the site with this text, plate included, so it uses the
+ * meta description. The spaces between the title's lines separate the words when the text is read out.
+ */
 export function Hero() {
   const { t } = useTranslation()
   const button =
@@ -18,11 +22,14 @@ export function Hero() {
   return (
     <section className="flex min-h-[calc(var(--svh)*100)] flex-col overflow-clip bg-background">
       <div className="relative flex flex-1 flex-col pt-[calc(max(0.75rem,env(safe-area-inset-top))+4.75rem)]">
-        <div className="relative z-1 mx-auto flex w-[calc(100%-2.5rem)] max-w-[101.2rem] flex-col gap-[min(1.25rem,calc(var(--svh)*2.2))] lg:my-auto lg:w-[92%] lg:gap-[min(2rem,calc(var(--svh)*3.5))] lg:pb-[calc(var(--svh)*4)]">
+        <div
+          data-nosnippet
+          className="relative z-1 mx-auto flex w-[calc(100%-2.5rem)] max-w-[101.2rem] flex-col gap-[min(1.25rem,calc(var(--svh)*2.2))] lg:my-auto lg:w-[92%] lg:gap-[min(2rem,calc(var(--svh)*3.5))] lg:pb-[calc(var(--svh)*4)]"
+        >
           <h1 className="flex enter flex-col gap-[0.12em] font-condensed text-[min(17.5vw,calc(var(--svh)*11),8rem)] leading-[0.95] font-bold tracking-[-0.01em] not-italic [--enter-distance:18px] [--enter-duration:700ms] [--enter-opacity:1] lg:text-[min(8.4vw,calc(var(--svh)*18),9.5rem)]">
-            <span>{t('hero.title')}</span>
+            <span>{t('hero.title')}</span>{' '}
             <span className="flex flex-col gap-[0.12em] lg:flex-row lg:items-center lg:gap-[0.22em]">
-              <span>{t('hero.callTitle')}</span>
+              <span>{t('hero.callTitle')}</span>{' '}
               <PhonePlate className="text-[min(15.4vw,calc(var(--svh)*11),8rem)] tracking-[0.01em] lg:text-[0.86em]" />
             </span>
           </h1>

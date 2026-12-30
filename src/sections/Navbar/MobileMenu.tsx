@@ -24,7 +24,7 @@ export function MobileMenu() {
           <Button
             variant="ghost"
             size="icon-touch"
-            className="lg:hidden"
+            className="xl:hidden"
             aria-label={t('nav.openMenu')}
           />
         }

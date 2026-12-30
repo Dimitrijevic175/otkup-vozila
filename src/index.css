@@ -163,6 +163,10 @@
     /* Keeps text out from under the notch when a phone is held sideways. */
     padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
   }
+  /* Tailwind leaves the plain arrow on buttons. */
+  button:not(:disabled) {
+    cursor: pointer;
+  }
   h1,
   h2,
   h3,

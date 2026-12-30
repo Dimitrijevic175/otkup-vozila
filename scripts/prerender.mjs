@@ -14,7 +14,11 @@ import { build, loadEnv } from 'vite'
 const root = path.resolve(import.meta.dirname, '..')
 const dist = path.join(root, 'dist')
 const temp = path.join(root, 'node_modules/.prerender')
-const siteUrl = (loadEnv('production', root).VITE_SITE_URL ?? '').replace(/\/+$/, '')
+// Without VITE_SITE_URL, Vercel's own name for the production domain (it comes without https://).
+const vercelDomain = process.env.VERCEL_PROJECT_PRODUCTION_URL
+const siteUrl = (
+  loadEnv('production', root).VITE_SITE_URL || (vercelDomain ? `https://${vercelDomain}` : '')
+).replace(/\/+$/, '')
 
 await build({
   root,
@@ -95,6 +99,6 @@ if (siteUrl) {
     `User-agent: *\nAllow: /\nSitemap: ${siteUrl}/sitemap.xml\n`,
   )
 } else {
-  console.warn('VITE_SITE_URL is not set: no canonical, og:image or sitemap in this build.')
+  console.warn('No site address (VITE_SITE_URL): no canonical, og:image or sitemap in this build.')
 }
 await rm(temp, { recursive: true, force: true })

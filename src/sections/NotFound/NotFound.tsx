@@ -1,8 +1,11 @@
 import { useTranslation } from 'react-i18next'
 
 import { ButtonLink } from '@/components/ButtonLink'
+import { TowScene } from '@/components/TowScene/TowScene'
+import { LOADED, towStory } from '@/components/TowScene/towStory'
 import { routes } from '@/config/routes'
-import { TowScene } from './TowScene'
+
+const frame = towStory(LOADED)
 
 /** The missing page is already on the truck. */
 export function NotFound() {
@@ -25,8 +28,8 @@ export function NotFound() {
           {t('notFound.home')}
         </ButtonLink>
       </div>
-      <div className="h-[min(49vw,24rem)]">
-        <TowScene label={t('notFound.scene')} />
+      <div className="h-[min(49vw,24rem)] overflow-clip">
+        <TowScene label={t('notFound.scene')} frame={frame} />
       </div>
     </section>
   )

@@ -9,6 +9,7 @@ import i18n from '@/i18n'
 import App from './App'
 
 const { t } = i18n
+const description = t('meta.description', { phone: site.phone.display })
 const render = (location: string) =>
   renderToString(
     <StrictMode>
@@ -24,7 +25,7 @@ export const pages = [
     page: routes.home,
     file: 'index.html',
     title: t('meta.title'),
-    description: t('meta.description'),
+    description,
     html: render(routes.home),
   },
   {
@@ -48,7 +49,7 @@ export const business = {
   '@context': 'https://schema.org',
   '@type': 'AutomotiveBusiness',
   name: t('meta.title'),
-  description: t('meta.description'),
+  description,
   telephone: site.phone.href.replace('tel:', ''),
   address: {
     '@type': 'PostalAddress',
