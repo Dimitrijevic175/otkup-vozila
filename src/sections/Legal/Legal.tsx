@@ -3,7 +3,16 @@ import { useTranslation } from 'react-i18next'
 import { site } from '@/config/site'
 import { photoCredits } from './photoCredits'
 
-const sections = ['operator', 'offer', 'content', 'data', 'language', 'map', 'rights'] as const
+const sections = [
+  'operator',
+  'offer',
+  'content',
+  'data',
+  'language',
+  'analytics',
+  'map',
+  'rights',
+] as const
 
 const link = 'underline underline-offset-3 hover:text-foreground'
 
