@@ -201,7 +201,11 @@
       },
       "language": {
         "title": "What the site remembers",
-        "text": "If you change the language or the background (light or dark), your choice is saved only in your browser. The site itself sets no cookies and does not track visits."
+        "text": "If you change the language or the background (light or dark), your choice is saved only in your browser."
+      },
+      "analytics": {
+        "title": "Visit statistics",
+        "text": "We use Google Analytics to see how many people visit the site and which pages they open. It sets cookies in your browser and sends Google data about the visit, such as the pages opened, the type of device and the approximate location. Google processes it under its own privacy policy. You can delete or block cookies in your browser settings."
       },
       "map": {
         "title": "Google map",

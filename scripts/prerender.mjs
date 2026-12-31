@@ -48,11 +48,13 @@ const template = replace(
   `<style>${css}</style>`,
 )
 
-/* The security header allows the inline script in index.html only by its hash. */
-const inline = template.match(/<script>([^<]*)<\/script>/)?.[1] ?? ''
-const hash = `sha256-${createHash('sha256').update(inline).digest('base64')}`
-if (!(await readFile(path.join(root, 'vercel.json'), 'utf8')).includes(hash)) {
-  throw new Error(`prerender: vercel.json must allow '${hash}' in script-src`)
+/* The security header allows the inline scripts in index.html only by their hashes. */
+const headers = await readFile(path.join(root, 'vercel.json'), 'utf8')
+for (const [, inline] of template.matchAll(/<script>([^<]*)<\/script>/g)) {
+  const hash = `sha256-${createHash('sha256').update(inline).digest('base64')}`
+  if (!headers.includes(hash)) {
+    throw new Error(`prerender: vercel.json must allow '${hash}' in script-src`)
+  }
 }
 
 for (const { page, file, title, description, html } of pages) {

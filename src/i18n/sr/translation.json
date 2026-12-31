@@ -201,7 +201,11 @@
       },
       "language": {
         "title": "Šta sajt pamti",
-        "text": "Ako promenite jezik ili pozadinu (svetlu ili tamnu), vaš izbor se čuva samo u vašem pregledaču. Sajt sam ne postavlja kolačiće i ne prati posete."
+        "text": "Ako promenite jezik ili pozadinu (svetlu ili tamnu), vaš izbor se čuva samo u vašem pregledaču."
+      },
+      "analytics": {
+        "title": "Merenje poseta",
+        "text": "Koristimo Google Analytics da vidimo koliko ljudi posećuje sajt i koje strane otvara. On postavlja kolačiće u vaš pregledač i šalje kompaniji Google podatke o poseti, kao što su otvorene strane, vrsta uređaja i približna lokacija. Google ih obrađuje prema svojim pravilima privatnosti. Kolačiće možete da obrišete ili blokirate u podešavanjima pregledača."
       },
       "map": {
         "title": "Google mapa",
